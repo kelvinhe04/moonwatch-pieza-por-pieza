@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es" class="loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moonwatch, pieza por pieza</title>
+<meta name="description" content="Un Omega Speedmaster Professional modelado en 3D que se desarma mientras bajas: cristal, bisel, agujas, caja y el calibre 3861 en marcha.">
+<meta name="theme-color" content="#dfe2e4">
+<meta property="og:title" content="Moonwatch, pieza por pieza">
+<meta property="og:description" content="Un Speedmaster Professional en 3D que se desarma mientras bajas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kelvinhe04.github.io/moonwatch-pieza-por-pieza/">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://kelvinhe04.github.io/moonwatch-pieza-por-pieza/og.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="watch.glb" as="fetch" crossorigin>
+  <script type="module" crossorigin src="./assets/index-C6vzFviC.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dayv0EVh.css">
+</head>
+<body>
+<div class="loader" id="loader" role="status">
+  <svg viewBox="-60 -60 120 120" aria-hidden="true"><g id="loaderTicks"></g></svg>
+  <p><span id="loaderText">Montando el reloj</span></p>
+</div>
+
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div class="back" id="back" aria-hidden="true">
+  <div class="word word-hero" data-word="hora"><span class="l">Moon</span><span class="r">watch</span></div>
+  <div class="word" data-word="cristal"><span>Hesalita</span></div>
+  <div class="word word-num" data-word="bisel"><span id="speed">500</span><small>km/h</small></div>
+  <div class="word" data-word="esfera"><span>Esfera</span></div>
+  <div class="word" data-word="caja"><span>Acero</span></div>
+  <div class="word" data-word="calibre"><span>3861</span></div>
+  <div class="word word-num" data-word="apolo"><span id="burn">14</span></div>
+  <div class="word" data-word="dorso"><span>1969</span></div>
+</div>
+<canvas id="stage"></canvas>
+<div class="labels" id="labels" aria-hidden="true"></div>
+
+<header class="bar">
+  <a href="#hora" class="brand">Moonwatch</a>
+  <button type="button" id="sound" aria-pressed="false">Oír el latido</button>
+</header>
+<nav class="dial-nav" id="nav" aria-label="Partes del reloj"></nav>
+
+<main>
+  <div id="track">
+    <section id="hora" data-title="Reloj" style="--len:1.7">
+      <div class="panel panel-hero">
+        <div class="lead">
+          <h1>Speedmaster Professional, pieza por pieza</h1>
+          <p>Baja y se desarma: primero el cristal, al final el volante.<span class="extra"> Todo lo que ves está modelado a escala, en milímetros.</span></p>
+        </div>
+        <div class="live">
+          <p>Va en hora: <time id="clock">00:00:00</time></p>
+          <p class="row"><button type="button" data-act="toggle">Arrancar cronógrafo</button><button type="button" data-act="reset" class="quiet">Poner a cero</button></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cristal" data-title="Cristal" style="--len:2">
+      <div class="panel at-left">
+        <h2>El cristal no es cristal</h2>
+        <p>Es hesalita, un acrílico abombado. Se raya con facilidad, pero un golpe no lo hace estallar en astillas, y dentro de una cápsula eso importa más que el brillo.</p>
+        <p class="note">En el centro lleva grabada una Ω diminuta que casi nadie encuentra. Aquí también está.</p>
+      </div>
+    </section>
+
+    <section id="bisel" data-title="Bisel" style="--len:3">
+      <div class="panel at-left">
+        <h2>La velocidad está en el borde</h2>
+        <p>Arranca el cronógrafo en un poste kilométrico y míralo en el siguiente. Si tardaste <b id="lap">7,2</b> segundos, la aguja señala tu velocidad media.</p>
+        <p class="note">El punto del 90 va encima del número y no al lado, como en los primeros Speedmaster.</p>
+      </div>
+    </section>
+
+    <section id="esfera" data-title="Esfera" style="--len:2.2">
+      <div class="panel at-right">
+        <h2>Una esfera con escalones</h2>
+        <p>El borde cae un peldaño y los tres contadores se hunden otro más. Bastan décimas de milímetro para que la luz los dibuje antes que la tinta.</p>
+        <p class="note">La pista exterior parte cada segundo en tres, porque el calibre late a 3 Hz.</p>
+      </div>
+    </section>
+
+    <section id="caja" data-title="Caja" style="--len:2.4">
+      <div class="panel at-left">
+        <h2>Las asas giran mientras caen</h2>
+        <p>Empiezan cepilladas en el flanco y acaban en un bisel pulido que se ensancha hasta ocupar toda la punta. Omega las llama asas lira.</p>
+        <dl><div><dt>Diámetro</dt><dd>42 mm</dd></div><div><dt>De asa a asa</dt><dd>47,5 mm</dd></div><div><dt>Grosor</dt><dd>13,5 mm</dd></div></dl>
+      </div>
+    </section>
+
+    <section id="calibre" data-title="Calibre" style="--len:3.4">
+      <div class="panel at-right">
+        <h2>Seis golpes por segundo</h2>
+        <p>Debajo de la tapa trabaja el calibre 3861, de carga manual y escape Co-Axial. El volante va y viene tres veces por segundo sobre una espiral de silicio que ignora los imanes.</p>
+        <dl><div><dt>Reserva</dt><dd>50 h</dd></div><div><dt>Rubíes</dt><dd>26</dd></div><div><dt>Antimagnético</dt><dd>15.000 gauss</dd></div></dl>
+      </div>
+    </section>
+
+    <section id="despiece" data-title="Despiece" style="--len:4.6">
+      <div class="panel at-top">
+        <h2>El reloj entero, fuera de su caja</h2>
+      </div>
+    </section>
+
+    <section id="apolo" data-title="14 segundos" style="--len:2.8">
+      <div class="panel at-left">
+        <h2>Catorce segundos, sin ordenador</h2>
+        <p>Abril de 1970. El Apolo 13 vuelve averiado y casi a oscuras. Para corregir el rumbo hay que encender el motor 14 segundos exactos, y Jack Swigert los cuenta con su Speedmaster.</p>
+        <p class="row"><button type="button" id="ignite" class="big">Encender el motor</button></p>
+        <p class="verdict" id="verdict" role="status">Te toca. Apágalo justo a los 14.</p>
+      </div>
+    </section>
+
+    <section id="dorso" data-title="Dorso" style="--len:2.4">
+      <div class="panel at-right">
+        <h2>El primero que pisó la Luna</h2>
+        <p>La NASA lo calificó para vuelo en marzo de 1965. En julio de 1969 Buzz Aldrin lo llevó sobre la superficie, atado por fuera del traje.</p>
+        <p class="note">La tapa lo cuenta en dos círculos, alrededor del hipocampo.</p>
+      </div>
+    </section>
+
+    <section id="manos" data-title="En tus manos" style="--len:1.6">
+      <div class="panel panel-play">
+        <div class="lead">
+          <h2>Ahora, en tus manos</h2>
+          <p>Arrastra para girarlo. Los pulsadores del reloj también funcionan.</p>
+        </div>
+        <div class="controls">
+          <p class="slide"><label for="explode">Desarmar</label>
+          <input type="range" id="explode" min="0" max="100" value="0"></p>
+          <button type="button" data-act="toggle">Arrancar cronógrafo</button>
+          <button type="button" data-act="reset" class="quiet">Poner a cero</button>
+          <button type="button" id="lights" class="quiet" aria-pressed="false">Apagar la luz</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="spec">
+    <h2>Lo que hay sobre la mesa</h2>
+    <table>
+      <tr><th scope="row">Referencia</th><td>310.30.42.50.01.001</td></tr>
+      <tr><th scope="row">Calibre</th><td>Omega 3861, cronógrafo de carga manual</td></tr>
+      <tr><th scope="row">Cristal</th><td>Hesalita</td></tr>
+      <tr><th scope="row">Entre asas</th><td>20 mm</td></tr>
+      <tr><th scope="row">Estanqueidad</th><td>50 metros</td></tr>
+      <tr><th scope="row">Peso</th><td>134 gramos con brazalete</td></tr>
+    </table>
+  </div>
+  <div class="credits">
+    <p>Modelo hecho en Blender a partir de fotografías públicas del reloj y animado con Three.js y GSAP. El calibre está simplificado: están las piezas que se mueven y las que se ven, no todas las que lleva.</p>
+    <p>Mapas de la Luna: NASA Scientific Visualization Studio, sonda LRO.</p>
+    <p>Proyecto personal, sin ánimo de lucro ni relación con OMEGA SA. Omega y Speedmaster son marcas de su titular.</p>
+  </div>
+</footer>
+<noscript><p style="padding:2rem">Esta página necesita JavaScript y WebGL para mostrar el reloj.</p></noscript>
+</body>
+</html>
